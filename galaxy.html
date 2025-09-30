@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Galaxy </title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  margin: 0;
+  background: url('./Tranquil\ Universe\ Background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.galaxy {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  background-image: url(./418e9d37-b675-4507-990f-8de94488eebe-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  
+}
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: rotate 20s linear infinite;
+}
+
+.orbit1 { width: 75px; height: 75px; animation-duration: 10s; }
+.orbit2 { width: 150px; height: 150px; animation-duration: 15s; }
+.orbit3 { width: 225px; height: 225px; animation-duration: 20s; }
+.orbit4 { width: 300px; height: 300px; animation-duration: 25s; }
+.orbit5 { width: 375px; height: 375px; animation-duration: 30s; }
+.orbit6 { width: 450px; height: 450px; animation-duration: 35s; }
+.orbit7 { width: 525px; height: 525px; animation-duration: 40s; }
+.orbit8 { width: 600px; height: 600px; animation-duration: 45s; }
+
+/* Planet styles */
+.planet {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.planet1 {
+  background-image: url(./cc897ff5-8841-4f2f-b7fd-09ad396f37c0-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%; }
+.planet2 { background-image: url(./cc897ff5-8841-4f2f-b7fd-09ad396f37c0-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%;
+}
+.planet3 { background-image: url(./a0030f4c-5ad9-4e4b-8ea7-df60378b79f1-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%; 
+}
+.planet4 { background-image: url(./ed9c5ac1-7d72-49e8-a2c3-7e76b4b954c9-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%;
+  }
+.planet5 { background-image: url(./fb8d93aa-cc95-4b0e-89e1-e93ba4c8f9e9-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%;
+ }
+.planet6 { background-image: url(./2849c149-36f4-4333-a6fd-d9822563270b-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%;
+}
+.planet7 { background-image: url(./Named_after_the_enchanting_Roman_goddess__Venus_is_-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  left: 100%; }
+.planet8 { background-image: url(./Uranus___National_Schools__Observatory-removebg-preview.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+   left: 100%; }
+
+@keyframes rotate {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="galaxy">
+    <div class="sun"></div>
+
+    
+    <div class="orbit orbit1">
+      <div class="planet planet1"></div>
+    </div>
+
+    <div class="orbit orbit2">
+      <div class="planet planet2"></div>
+    </div>
+
+    <div class="orbit orbit3">
+      <div class="planet planet3"></div>
+    </div>
+
+    <div class="orbit orbit4">
+      <div class="planet planet4"></div>
+    </div>
+
+    <div class="orbit orbit5">
+      <div class="planet planet5"></div>
+    </div>
+
+    <div class="orbit orbit6">
+      <div class="planet planet6"></div>
+    </div>
+
+    <div class="orbit orbit7">
+      <div class="planet planet7"></div>
+    </div>
+
+    <div class="orbit orbit8">
+      <div class="planet planet8"></div>
+    </div>
+    
+  </div>
+</body>
+</html>
